@@ -1,0 +1,191 @@
+{
+  "name": "Send CSV Report",
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT\n    spare_code,\n    spare_name,\n    spare_description,\n    spare_type,\n    spare_status,\n    price::TEXT AS price,\n    quantity,\n    updated_at\nFROM spares\nORDER BY spare_code;",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.8,
+      "position": [
+        224,
+        0
+      ],
+      "id": "29b9ae22-c1f2-41a6-9db3-63f5346b2bb2",
+      "name": "Read Spares",
+      "credentials": {
+        "postgres": {
+          "id": "dqD2zfqDTemndMN5",
+          "name": "Postgres account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\n\nconst fields = [\n    'spare_code',\n    'spare_name',\n    'spare_description',\n    'spare_type',\n    'spare_status',\n    'price',\n    'quantity',\n    'updated_at'\n];\n\nfunction escapeCsv(value) {\n    const str = String(value ?? '');\n\n    if (/[;\"\\r\\n]/.test(str)) {\n        return '\"' + str.replace(/\"/g, '\"\"') + '\"';\n    }\n\n    return str;\n}\n\nconst csv = items.map(item =>\n    fields.map(field =>\n        escapeCsv(item.json[field])\n    ).join(';')\n).join('\\n');\n\nreturn [{\n    json: {\n        csv: csv,\n        count: items.length\n    }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        448,
+        0
+      ],
+      "id": "b7b9fef8-500b-4837-bf38-581aac110f39",
+      "name": "Generate CSV"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://77.67.89.207:8080/auth/token",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "username",
+              "value": "={{ $env.API_USERNAME }}"
+            },
+            {
+              "name": "password",
+              "value": "={{ $env.API_PASSWORD }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        672,
+        0
+      ],
+      "id": "0fcd2e10-4813-48ef-b24f-fc308b9cde82",
+      "name": "Get Auth Token"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://77.67.89.207:8080/report/csv",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "={{ 'Bearer ' + $json.token }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "text/csv",
+        "body": "={{ $('Generate CSV').first().json.csv }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        896,
+        0
+      ],
+      "id": "7fef0d1a-03e7-4d38-a6e5-94612340ebff",
+      "name": "Send CSV Report"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "6f5eade1-fd72-4d3e-a97c-fd1539ca0cc8",
+      "name": "Запуск"
+    },
+    {
+      "parameters": {
+        "url": "={{ 'http://77.67.89.207:8080/students/' + $env.API_STUDENT_ID + '/results' }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1104,
+        0
+      ],
+      "id": "8b6b2291-8c49-4704-bf2a-8c0824d93b8c",
+      "name": "Check Result"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Read Spares": {
+      "main": [
+        [
+          {
+            "node": "Generate CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate CSV": {
+      "main": [
+        [
+          {
+            "node": "Get Auth Token",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Auth Token": {
+      "main": [
+        [
+          {
+            "node": "Send CSV Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send CSV Report": {
+      "main": [
+        [
+          {
+            "node": "Check Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Запуск": {
+      "main": [
+        [
+          {
+            "node": "Read Spares",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "32e58091-251e-4ecc-aabb-be02f03ee48e",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5de5dae809d9e68f50ccd8dad6adab8f437cb4d854a745dd6722278026083a24"
+  },
+  "nodeGroups": [],
+  "id": "mHoQcGuBy4WYC798",
+  "tags": []
+}
