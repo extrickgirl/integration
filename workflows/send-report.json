@@ -38,7 +38,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "http://77.67.89.207:8080/auth/token",
+        "url": "={{ $env.API_BASE_URL + '/auth/token' }}",
         "sendBody": true,
         "bodyParameters": {
           "parameters": [
@@ -66,7 +66,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "http://77.67.89.207:8080/report/csv",
+        "url": "={{ $env.API_BASE_URL + '/report/csv' }}",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -104,7 +104,7 @@
     },
     {
       "parameters": {
-        "url": "={{ 'http://77.67.89.207:8080/students/' + $env.API_STUDENT_ID + '/results' }}",
+        "url": "={{ $env.API_BASE_URL + '/students/' + $env.API_STUDENT_ID + '/results' }}",
         "options": {}
       },
       "type": "n8n-nodes-base.httpRequest",
@@ -180,7 +180,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "32e58091-251e-4ecc-aabb-be02f03ee48e",
+  "versionId": "103fa2a9-f3bd-4c6b-b4ab-892d8c455941",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "5de5dae809d9e68f50ccd8dad6adab8f437cb4d854a745dd6722278026083a24"

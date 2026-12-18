@@ -25,6 +25,7 @@ services:
       API_USERNAME: ${API_USERNAME}
       API_PASSWORD: ${API_PASSWORD}
       API_STUDENT_ID: ${API_STUDENT_ID}
+      API_BASE_URL: ${API_BASE_URL}
     volumes:
       - n8n_data:/home/node/.n8n
     depends_on:

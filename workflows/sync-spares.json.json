@@ -14,7 +14,7 @@
     },
     {
       "parameters": {
-        "url": "http://77.67.89.207:8080/cms/spares",
+        "url": "={{ $env.API_BASE_URL + '/cms/spares' }}",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpBasicAuth",
         "sendQuery": true,
@@ -112,7 +112,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "79b0bbba-eb27-4fc6-8b4c-af557e4cc0a7",
+  "versionId": "699e4b85-ba7f-4e8c-a897-dc0efbf637bc",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "5de5dae809d9e68f50ccd8dad6adab8f437cb4d854a745dd6722278026083a24"

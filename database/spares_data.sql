@@ -1,0 +1,133 @@
+--
+-- PostgreSQL database dump
+--
+
+\restrict EX8Yc63cPeok6EtGRFk339c1e529rngaxf6RzUwfPMZfd76iwBrKz02kWDcO1My
+
+-- Dumped from database version 17.12 (Debian 17.12-1.pgdg13+1)
+-- Dumped by pg_dump version 17.12 (Debian 17.12-1.pgdg13+1)
+
+SET statement_timeout = 0;
+SET lock_timeout = 0;
+SET idle_in_transaction_session_timeout = 0;
+SET transaction_timeout = 0;
+SET client_encoding = 'UTF8';
+SET standard_conforming_strings = on;
+SELECT pg_catalog.set_config('search_path', '', false);
+SET check_function_bodies = false;
+SET xmloption = content;
+SET client_min_messages = warning;
+SET row_security = off;
+
+--
+-- Data for Name: spares; Type: TABLE DATA; Schema: public; Owner: -
+--
+
+INSERT INTO public.spares VALUES ('SPARE-45', 'Spare Part 5', 'Description for spare part 5', 'ENGINE', 'IN_TRANSIT', 15, 42, '2026-11-26T17:23:02.906629306', '2026-11-26 23:49:18.923643+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-46', 'Spare Part 6', 'Description for spare part 6', 'BATTERY', 'RESERVED', 13, 42, '2026-11-26T17:23:02.906645011', '2026-11-26 23:49:18.923643+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-47', 'Spare Part 7', 'Description for spare part 7', 'RADIATOR', 'AVAILABLE', 4, 26, '2026-11-26T17:23:02.906704422', '2026-11-26 23:49:18.923643+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-48', 'Spare Part 8', 'Description for spare part 8', 'BATTERY', 'OUT_OF_STOCK', 21, 36, '2026-11-26T17:23:02.906738308', '2026-11-26 23:49:18.923643+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-49', 'Spare Part 9', 'Description for spare part 9', 'BRAKE', 'RESERVED', 18, 19, '2026-11-26T17:23:02.906782505', '2026-11-26 23:49:18.923643+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-50', 'Spare Part 10', 'Description for spare part 10', 'TIRE', 'DAMAGED', 37, 27, '2026-11-26T17:23:02.906804708', '2026-11-26 23:49:18.923643+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-51', 'Spare Part 11', 'Description for spare part 11', 'BATTERY', 'RESERVED', 36, 37, '2026-11-26T17:23:02.906841975', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-52', 'Spare Part 12', 'Description for spare part 12', 'BATTERY', 'DAMAGED', 13, 50, '2026-11-26T17:23:02.906864630', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-53', 'Spare Part 13', 'Description for spare part 13', 'ENGINE', 'RESERVED', 9, 15, '2026-11-26T17:23:02.906886533', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-54', 'Spare Part 14', 'Description for spare part 14', 'ENGINE', 'RESERVED', 17, 47, '2026-11-26T17:23:02.906902263', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-55', 'Spare Part 15', 'Description for spare part 15', 'BRAKE', 'RESERVED', 16, 42, '2026-11-26T17:23:02.906934443', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-56', 'Spare Part 16', 'Description for spare part 16', 'ENGINE', 'IN_TRANSIT', 42, 3, '2026-11-26T17:23:02.906950811', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-57', 'Spare Part 17', 'Description for spare part 17', 'ENGINE', 'AVAILABLE', 41, 25, '2026-11-26T17:23:02.906964412', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-58', 'Spare Part 18', 'Description for spare part 18', 'ENGINE', 'AVAILABLE', 12, 29, '2026-11-26T17:23:02.906990542', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-59', 'Spare Part 19', 'Description for spare part 19', 'CLUTCH', 'AVAILABLE', 22, 47, '2026-11-26T17:23:02.907011828', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-60', 'Spare Part 20', 'Description for spare part 20', 'RADIATOR', 'IN_TRANSIT', 41, 39, '2026-11-26T17:23:02.907028334', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-61', 'Spare Part 21', 'Description for spare part 21', 'CLUTCH', 'AVAILABLE', 9, 23, '2026-11-26T17:23:02.907400975', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-62', 'Spare Part 22', 'Description for spare part 22', 'CLUTCH', 'AVAILABLE', 47, 50, '2026-11-26T17:23:02.907507699', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-63', 'Spare Part 23', 'Description for spare part 23', 'GEARBOX', 'AVAILABLE', 25, 27, '2026-11-26T17:23:02.907637417', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-64', 'Spare Part 24', 'Description for spare part 24', 'RADIATOR', 'DAMAGED', 6, 23, '2026-11-26T17:23:02.907648546', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-65', 'Spare Part 25', 'Description for spare part 25', 'GEARBOX', 'IN_TRANSIT', 33, 23, '2026-11-26T17:23:02.907656046', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-66', 'Spare Part 26', 'Description for spare part 26', 'GEARBOX', 'AVAILABLE', 49, 42, '2026-11-26T17:23:02.907672890', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-67', 'Spare Part 27', 'Description for spare part 27', 'TIRE', 'RESERVED', 9, 19, '2026-11-26T17:23:02.907681152', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-68', 'Spare Part 28', 'Description for spare part 28', 'TIRE', 'AVAILABLE', 38, 44, '2026-11-26T17:23:02.907688346', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-69', 'Spare Part 29', 'Description for spare part 29', 'RADIATOR', 'DAMAGED', 25, 23, '2026-11-26T17:23:02.907695693', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-70', 'Spare Part 30', 'Description for spare part 30', 'BRAKE', 'AVAILABLE', 18, 24, '2026-11-26T17:23:02.907709840', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-71', 'Spare Part 31', 'Description for spare part 31', 'CLUTCH', 'RESERVED', 40, 23, '2026-11-26T17:23:02.907717760', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-72', 'Spare Part 32', 'Description for spare part 32', 'BATTERY', 'RESERVED', 17, 45, '2026-11-26T17:23:02.907724929', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-73', 'Spare Part 33', 'Description for spare part 33', 'GEARBOX', 'AVAILABLE', 43, 20, '2026-11-26T17:23:02.907737887', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-74', 'Spare Part 34', 'Description for spare part 34', 'CLUTCH', 'RESERVED', 3, 44, '2026-11-26T17:23:02.907752801', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-75', 'Spare Part 35', 'Description for spare part 35', 'RADIATOR', 'DAMAGED', 36, 11, '2026-11-26T17:23:02.907760717', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-76', 'Spare Part 36', 'Description for spare part 36', 'RADIATOR', 'RESERVED', 7, 48, '2026-11-26T17:23:02.907773692', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-77', 'Spare Part 37', 'Description for spare part 37', 'GEARBOX', 'DAMAGED', 6, 19, '2026-11-26T17:23:02.907783362', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-78', 'Spare Part 38', 'Description for spare part 38', 'TIRE', 'OUT_OF_STOCK', 2, 17, '2026-11-26T17:23:02.907790668', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-79', 'Spare Part 39', 'Description for spare part 39', 'BRAKE', 'OUT_OF_STOCK', 0, 33, '2026-11-26T17:23:02.907797845', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-80', 'Spare Part 40', 'Description for spare part 40', 'RADIATOR', 'AVAILABLE', 4, 30, '2026-11-26T17:23:02.907811151', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-81', 'Spare Part 41', 'Description for spare part 41', 'CLUTCH', 'AVAILABLE', 43, 24, '2026-11-26T17:23:02.907820002', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-82', 'Spare Part 42', 'Description for spare part 42', 'BATTERY', 'OUT_OF_STOCK', 6, 37, '2026-11-26T17:23:02.907827512', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-83', 'Spare Part 43', 'Description for spare part 43', 'GEARBOX', 'OUT_OF_STOCK', 2, 25, '2026-11-26T17:23:02.907834611', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-84', 'Spare Part 44', 'Description for spare part 44', 'ENGINE', 'AVAILABLE', 29, 6, '2026-11-26T17:23:02.907848435', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-85', 'Spare Part 45', 'Description for spare part 45', 'RADIATOR', 'OUT_OF_STOCK', 19, 21, '2026-11-26T17:23:02.907856749', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-86', 'Spare Part 46', 'Description for spare part 46', 'CLUTCH', 'IN_TRANSIT', 13, 3, '2026-11-26T17:23:02.907863999', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-87', 'Spare Part 47', 'Description for spare part 47', 'ENGINE', 'OUT_OF_STOCK', 11, 34, '2026-11-26T17:23:02.907871170', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-88', 'Spare Part 48', 'Description for spare part 48', 'CLUTCH', 'DAMAGED', 15, 2, '2026-11-26T17:23:02.907885412', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-89', 'Spare Part 49', 'Description for spare part 49', 'CLUTCH', 'IN_TRANSIT', 2, 22, '2026-11-26T17:23:02.907893645', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-90', 'Spare Part 50', 'Description for spare part 50', 'TIRE', 'OUT_OF_STOCK', 14, 34, '2026-11-26T17:23:02.907900721', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-91', 'Spare Part 51', 'Description for spare part 51', 'GEARBOX', 'AVAILABLE', 47, 16, '2026-11-26T17:23:02.907913445', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-92', 'Spare Part 52', 'Description for spare part 52', 'TIRE', 'DAMAGED', 23, 26, '2026-11-26T17:23:02.907923141', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-93', 'Spare Part 53', 'Description for spare part 53', 'RADIATOR', 'OUT_OF_STOCK', 34, 40, '2026-11-26T17:23:02.907972204', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-94', 'Spare Part 54', 'Description for spare part 54', 'CLUTCH', 'DAMAGED', 25, 3, '2026-11-26T17:23:02.907982624', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-1', 'Spare Part 1', 'Description for spare part 1', 'BATTERY', 'IN_TRANSIT', 19, 34, '2026-11-26T17:23:02.904845984', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-95', 'Spare Part 55', 'Description for spare part 55', 'ENGINE', 'RESERVED', 4, 10, '2026-11-26T17:23:02.907997026', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-96', 'Spare Part 56', 'Description for spare part 56', 'ENGINE', 'OUT_OF_STOCK', 48, 35, '2026-11-26T17:23:02.908006340', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-97', 'Spare Part 57', 'Description for spare part 57', 'ENGINE', 'RESERVED', 36, 8, '2026-11-26T17:23:02.908013750', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-98', 'Spare Part 58', 'Description for spare part 58', 'GEARBOX', 'IN_TRANSIT', 45, 3, '2026-11-26T17:23:02.908020842', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-99', 'Spare Part 59', 'Description for spare part 59', 'ENGINE', 'AVAILABLE', 20, 37, '2026-11-26T17:23:02.908039638', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-100', 'Spare Part 60', 'Description for spare part 60', 'BRAKE', 'IN_TRANSIT', 20, 44, '2026-11-26T17:23:02.908048581', '2026-12-18 16:18:39.786642+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-2', 'Spare Part 2', 'Description for spare part 2', 'GEARBOX', 'OUT_OF_STOCK', 39, 30, '2026-11-26T17:23:02.905155097', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-3', 'Spare Part 3', 'Description for spare part 3', 'ENGINE', 'DAMAGED', 19, 44, '2026-11-26T17:23:02.905168447', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-4', 'Spare Part 4', 'Description for spare part 4', 'TIRE', 'DAMAGED', 48, 40, '2026-11-26T17:23:02.905176091', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-5', 'Spare Part 5', 'Description for spare part 5', 'GEARBOX', 'RESERVED', 15, 7, '2026-11-26T17:23:02.905183212', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-6', 'Spare Part 6', 'Description for spare part 6', 'TIRE', 'OUT_OF_STOCK', 20, 11, '2026-11-26T17:23:02.905204398', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-7', 'Spare Part 7', 'Description for spare part 7', 'TIRE', 'AVAILABLE', 49, 49, '2026-11-26T17:23:02.905223027', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-8', 'Spare Part 8', 'Description for spare part 8', 'TIRE', 'RESERVED', 3, 49, '2026-11-26T17:23:02.905240506', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-9', 'Spare Part 9', 'Description for spare part 9', 'BRAKE', 'OUT_OF_STOCK', 15, 19, '2026-11-26T17:23:02.905300043', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-10', 'Spare Part 10', 'Description for spare part 10', 'GEARBOX', 'IN_TRANSIT', 33, 6, '2026-11-26T17:23:02.905327890', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-11', 'Spare Part 11', 'Description for spare part 11', 'TIRE', 'IN_TRANSIT', 43, 11, '2026-11-26T17:23:02.905349774', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-12', 'Spare Part 12', 'Description for spare part 12', 'RADIATOR', 'AVAILABLE', 4, 36, '2026-11-26T17:23:02.905370014', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-13', 'Spare Part 13', 'Description for spare part 13', 'BATTERY', 'AVAILABLE', 47, 8, '2026-11-26T17:23:02.905403662', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-14', 'Spare Part 14', 'Description for spare part 14', 'ENGINE', 'AVAILABLE', 36, 25, '2026-11-26T17:23:02.905427411', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-15', 'Spare Part 15', 'Description for spare part 15', 'BATTERY', 'RESERVED', 46, 26, '2026-11-26T17:23:02.905443899', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-16', 'Spare Part 16', 'Description for spare part 16', 'TIRE', 'AVAILABLE', 37, 37, '2026-11-26T17:23:02.905452334', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-17', 'Spare Part 17', 'Description for spare part 17', 'ENGINE', 'RESERVED', 27, 41, '2026-11-26T17:23:02.905482847', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-18', 'Spare Part 18', 'Description for spare part 18', 'BATTERY', 'OUT_OF_STOCK', 29, 11, '2026-11-26T17:23:02.905505154', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-19', 'Spare Part 19', 'Description for spare part 19', 'RADIATOR', 'AVAILABLE', 8, 41, '2026-11-26T17:23:02.905526215', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-20', 'Spare Part 20', 'Description for spare part 20', 'BRAKE', 'IN_TRANSIT', 23, 40, '2026-11-26T17:23:02.905547244', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-21', 'Spare Part 21', 'Description for spare part 21', 'BRAKE', 'AVAILABLE', 37, 42, '2026-11-26T17:23:02.905581740', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-22', 'Spare Part 22', 'Description for spare part 22', 'RADIATOR', 'RESERVED', 45, 9, '2026-11-26T17:23:02.905603668', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-23', 'Spare Part 23', 'Description for spare part 23', 'GEARBOX', 'IN_TRANSIT', 19, 46, '2026-11-26T17:23:02.905622536', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-24', 'Spare Part 24', 'Description for spare part 24', 'RADIATOR', 'RESERVED', 36, 48, '2026-11-26T17:23:02.905654530', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-25', 'Spare Part 25', 'Description for spare part 25', 'BATTERY', 'DAMAGED', 49, 17, '2026-11-26T17:23:02.905675547', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-26', 'Spare Part 26', 'Description for spare part 26', 'CLUTCH', 'OUT_OF_STOCK', 1, 13, '2026-11-26T17:23:02.905693148', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-27', 'Spare Part 27', 'Description for spare part 27', 'CLUTCH', 'IN_TRANSIT', 45, 32, '2026-11-26T17:23:02.905710959', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-28', 'Spare Part 28', 'Description for spare part 28', 'TIRE', 'AVAILABLE', 25, 15, '2026-11-26T17:23:02.905748532', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-29', 'Spare Part 29', 'Description for spare part 29', 'BATTERY', 'OUT_OF_STOCK', 30, 6, '2026-11-26T17:23:02.905772326', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-30', 'Spare Part 30', 'Description for spare part 30', 'GEARBOX', 'DAMAGED', 38, 7, '2026-11-26T17:23:02.905793149', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-31', 'Spare Part 31', 'Description for spare part 31', 'CLUTCH', 'DAMAGED', 1, 50, '2026-11-26T17:23:02.905813374', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-32', 'Spare Part 32', 'Description for spare part 32', 'RADIATOR', 'AVAILABLE', 16, 31, '2026-11-26T17:23:02.905849982', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-33', 'Spare Part 33', 'Description for spare part 33', 'TIRE', 'RESERVED', 41, 26, '2026-11-26T17:23:02.905873591', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-34', 'Spare Part 34', 'Description for spare part 34', 'CLUTCH', 'OUT_OF_STOCK', 45, 42, '2026-11-26T17:23:02.905935503', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-35', 'Spare Part 35', 'Description for spare part 35', 'GEARBOX', 'IN_TRANSIT', 15, 18, '2026-11-26T17:23:02.905973007', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-36', 'Spare Part 36', 'Description for spare part 36', 'TIRE', 'AVAILABLE', 5, 16, '2026-11-26T17:23:02.905996088', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-37', 'Spare Part 37', 'Description for spare part 37', 'TIRE', 'RESERVED', 18, 15, '2026-11-26T17:23:02.906015888', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-38', 'Spare Part 38', 'Description for spare part 38', 'RADIATOR', 'OUT_OF_STOCK', 36, 11, '2026-11-26T17:23:02.906036767', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-39', 'Spare Part 39', 'Description for spare part 39', 'CLUTCH', 'AVAILABLE', 3, 11, '2026-11-26T17:23:02.906073185', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-40', 'Spare Part 40', 'Description for spare part 40', 'GEARBOX', 'DAMAGED', 37, 5, '2026-11-26T17:23:02.906335512', '2026-11-26 23:49:18.923643+00', '2026-11-27 00:46:42.194926+00');
+INSERT INTO public.spares VALUES ('SPARE-41', 'Spare Part 1', 'Description for spare part 1', 'TIRE', 'AVAILABLE', 49, 16, '2026-11-26T17:23:02.906581262', '2026-11-26 23:49:18.923643+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-42', 'Spare Part 2', 'Description for spare part 2', 'BRAKE', 'AVAILABLE', 14, 1, '2026-11-26T17:23:02.906588957', '2026-11-26 23:49:18.923643+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-43', 'Spare Part 3', 'Description for spare part 3', 'BRAKE', 'RESERVED', 41, 40, '2026-11-26T17:23:02.906596012', '2026-11-26 23:49:18.923643+00', '2026-12-18 16:18:39.786642+00');
+INSERT INTO public.spares VALUES ('SPARE-44', 'Spare Part 4', 'Description for spare part 4', 'CLUTCH', 'RESERVED', 8, 25, '2026-11-26T17:23:02.906613250', '2026-11-26 23:49:18.923643+00', '2026-12-18 16:18:39.786642+00');
+
+
+--
+-- PostgreSQL database dump complete
+--
+
+\unrestrict EX8Yc63cPeok6EtGRFk339c1e529rngaxf6RzUwfPMZfd76iwBrKz02kWDcO1My
+
